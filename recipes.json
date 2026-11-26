@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-30",
+ "updated": "2026-11-26",
  "recipes": [
   {
    "id": "001",
@@ -7399,6 +7399,38 @@
     "Mercurochrome contained mercury and isn't sold in the US anymore; a drop of food coloring gives the color instead. Keep bluing away from kids and pets."
    ],
    "flags": []
+  },
+  {
+   "id": "200",
+   "title": "Steve Jones Rolls (Cloverleaf Rolls)",
+   "category": "Breads",
+   "format": "From William (no card, written from memory)",
+   "contributor": "Steve Jones",
+   "yield": "About 12 rolls per loaf",
+   "time": "Thaw 2 to 3 hr · Rise 1 to 2 hr · Bake 15 to 20 min",
+   "date": "",
+   "photos": [],
+   "ingredients": [
+    "1 Rhodes frozen bread loaf (1 lb) per 12 rolls",
+    "Butter or nonstick spray, for the muffin pan",
+    "2 to 3 tablespoons butter, melted, for brushing"
+   ],
+   "steps": [
+    "Thaw the loaf until soft enough to cut: about 2 to 3 hours on the counter, or overnight in the fridge. Steve let it rise a bit at this stage too.",
+    "Grease a 12-cup muffin pan.",
+    "Cut the loaf into 36 walnut-size pieces and roll each into a smooth ball.",
+    "Put 3 balls in each muffin cup so they sit together like a clover.",
+    "Cover loosely with greased plastic wrap. Let rise until about doubled and a little above the rim of the pan, about 1 to 2 hours depending on how warm the kitchen is.",
+    "Heat the oven to 350°. Remove the plastic and bake 15 to 20 minutes, until golden brown on top. Start checking at 15 minutes; dark pans brown faster.",
+    "Brush the tops with melted butter right out of the oven. Serve warm."
+   ],
+   "notes": [
+    "Steve Jones is William's dad. He made these with Rhodes frozen loaves, rolling the dough into three small balls per cupcake cup.",
+    "Bake times and temperature follow the usual Rhodes cloverleaf method."
+   ],
+   "flags": [
+    "No card for this one; written from William's memory of how Steve made them. If Steve has his own times or adds anything (like butter between the balls), his version replaces this."
+   ]
   }
  ]
 }
